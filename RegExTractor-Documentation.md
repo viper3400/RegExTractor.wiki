@@ -1,0 +1,1 @@
+[Deutsche Benutzerdokumentation](https://github.com/viper3400/RegExTractor/wiki/de:userdocumentation)

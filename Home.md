@@ -1,1 +1,0 @@
-Deutsche Version (German version)
