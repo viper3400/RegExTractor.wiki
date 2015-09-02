@@ -22,6 +22,7 @@ Dem Benutzer von RegExTractor müssen die folgenden Parameter bekannt sein:
 
 ### SearchTermFile
 * Gibt den Namen der Textdatei an, die die Suchausdrücke enthält, nach denen das zuvor genannten Verzeichnis unter Berücksichtigung des genannten Filters durchsucht werden soll.
+* Die Textdatei kann einen oder mehrere reguläre Ausdrücke enthalten, dabei muss jeder reguläre Ausdruck auf einer neuen Zeile stehen.
 
 ### Ausgabedatei
 * Bezeichnet den Namen und den Pfad der XML Datei, in die die Suchresultate geschrieben werden
