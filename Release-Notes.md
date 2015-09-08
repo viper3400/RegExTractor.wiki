@@ -1,0 +1,3 @@
+# 1.3 
+* When handling lot of files an OutOfMemoryException was raised, especially when using RegExTractor Notepad++ integration. Therefore the threads in AsyncFileIterator are now limited to for file threads each time.
+* Paths and filenames are now read directly from the textboxes, for instance in scenarios where paths and filenames are inserted by copy and paste. Because of a bug, paths and filenames had to be selected from within the folder and file dialogs to gain effect.
