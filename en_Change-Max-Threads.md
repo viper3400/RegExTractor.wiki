@@ -1,0 +1,1 @@
+In default mode RegExTractor uses 4 thread for iterating through files. You may change this in the about dialog in the GUI (context menu) or by using the -t parameter in console application.
